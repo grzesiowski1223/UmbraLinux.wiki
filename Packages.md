@@ -1,5 +1,5 @@
 Packages used in our Distro (14.08.2025 onwards)
-A- Acl 2.3.2
+- Acl 2.3.2
 - Attr 2.5.2
 - Autoconf 2.72
 - Automake 1.17
