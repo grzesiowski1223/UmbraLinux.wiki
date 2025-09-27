@@ -1,5 +1,5 @@
 ## Our site:
-# www.umbralinux.rf.gd
+### www.umbralinux.rf.gd
 
-### Our forum:
-# www.umbralinux.rf.gd/forum
+## Our forum:
+### www.umbralinux.rf.gd/forum
