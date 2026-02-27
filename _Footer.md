@@ -1,9 +1,9 @@
 ## Our site:
-### www.umbralinux.rf.gd
+### www.umbralinux.org
 
 ## Our forum:
-### www.umbralinux.rf.gd/forum
+### www.umbralinux.org/forum
 
 
 ## Documentation:
-### https://umbralinux.rf.gd/wiki/index.php/Main_Page
+### https://umbralinux.org/wiki/index.php/Main_Page
