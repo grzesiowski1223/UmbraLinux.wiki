@@ -1,3 +1,5 @@
+# Do not use this page as guidance official WIKI is on [https://umbralinux.org/wiki](https://umbralinux.org/wiki)
+
 ##Packages used in our Distro (27.09.2025 onwards)
 
 - Acl-2.3.2  
